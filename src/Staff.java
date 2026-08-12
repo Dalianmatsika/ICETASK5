@@ -1,6 +1,6 @@
 public abstract class Staff implements iStaff {
-    private int staffNumber;
-    private String staffLocation;
+    private final int staffNumber;
+    private final String staffLocation;
 
 
     public Staff(int staffNumber, String staffLocation) {
